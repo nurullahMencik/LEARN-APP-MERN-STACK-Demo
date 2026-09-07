@@ -1,53 +1,45 @@
-# Eğitim Platformu (Udemy Klonu/Benzeri)
-Bu proje, modern web teknolojilerini kullanarak geliştirilmiş kapsamlı bir eğitim platformudur.
-Kullanıcılara güvenli bir ortamda kurslara erişim, içerik yönetimi, kişiselleştirilmiş öğrenme yol haritaları ve daha fazlasını sunar.
-## Canlı 
+# 🎓 Eğitim Platformu (Udemy Klonu)
 
-Projenin çalışan halini incelemek için aşağıdaki linki ziyaret edebilirsiniz:
+Bu proje, modern web teknolojilerini kullanarak geliştirilmiş kapsamlı bir eğitim platformudur. Kullanıcılara güvenli bir ortamda kurslara erişim, içerik yönetimi ve kişiselleştirilmiş öğrenme yol haritaları sunar.
 
-* **Canlı Site:** http://konyaereglisatis.com
-  
+---
 
-## Özellikler
+## 🔗 Bağlantılar
+
+* **Canlı Site:** (https://portfolio-udemy-frontend.vercel.app/)
+* **LinkedIn:** (https://www.linkedin.com/in/nurullah-mencik-6b692a216)
+* **Portfolio:** (https://www.nurullahmencik.com/)
+* **E-posta:** nurullahmencik42@gmail.com
+
+---
+
+## ✨ Özellikler
 
 * **Güvenli Kullanıcı Kimlik Doğrulaması:** JWT (JSON Web Tokens) ile güvenli kayıt ve giriş sistemi.
-* **Kurs İnceleme ve Detayları:** Kullanıcıların kursları detaylı bir şekilde inceleyebilmesi, puanlama ve yorum yapabilmesi.
-* **Sepete Ekleme ve Satın Alma Akışı:** Kursları sepete ekleme ve basit bir satın alma simülasyonu.
-* **Admin Paneli:** Yöneticilerin kursları, kullanıcıları ve diğer platform ayarlarını yönetebileceği ayrı bir arayüz.
-* **İçerik Yönetimi:** Eğitmenlerin veya adminlerin yeni kurslar eklemesi, mevcut kursları güncellemesi veya silmesi.
-* **Mobil Uyumlu Tasarım:** Responsive (duyarlı) tasarım ile farklı cihazlarda sorunsuz kullanım.
-* **Yapay Zeka Destekli Öğrenme Yol Haritası (Simülasyon):** Öğrencilere ilgi alanlarına ve öğrenme geçmişlerine göre kişiselleştirilmiş kurs önerileri ve yol haritaları sunma yeteneği (yapay zeka entegrasyonu simülasyonu veya temel mantıkla).
-* **Kullanıcı Profilleri:** Kullanıcıların kendi profillerini görüntülemesi ve düzenlemesi, satın aldığı kursları takip etmesi.
-* **Arama ve Filtreleme:** Kursları kolayca bulabilmek için arama ve filtreleme seçenekleri.
+* **Kurs İnceleme ve Detayları:** Detaylı inceleme, puanlama ve yorum yapabilme.
+* **Sepete Ekleme ve Satın Alma:** Kursları sepete ekleme ve satın alma simülasyonu.
+* **Admin Paneli:** Kurs, kullanıcı ve platform ayarları yönetimi.
+* **İçerik Yönetimi:** Yeni kurs ekleme, güncelleme ve silme (CRUD).
+* **Mobil Uyumlu Tasarım:** Responsive (duyarlı) tasarım.
+* **Yapay Zeka Destekli Yol Haritası:** Kişiselleştirilmiş kurs önerileri simülasyonu.
 
-## Teknolojiler
+---
 
-Bu proje aşağıdaki ana teknolojileri kullanarak geliştirilmiştir:
+## 🚀 Teknolojiler
 
 ### Frontend (Client)
-
-* **React.js:** Dinamik ve etkileşimli kullanıcı arayüzleri oluşturmak için önde gelen JavaScript kütüphanesi.
-* **Redux Toolkit:** Verimli ve ölçeklenebilir uygulama durumu yönetimi için.
-* **Tailwind CSS:** Hızlı ve duyarlı UI geliştirme için bir yardımcı sınıf CSS çerçevesi.
-* **Vite:** Hızlı geliştirme deneyimi sağlayan bir build aracı.
-* **Axios:** Backend API ile iletişim kurmak için HTTP istemcisi.
-* **React Router Dom:** SPA'lar için deklaratif yönlendirme.
+React.js, Redux Toolkit, Tailwind CSS, Vite, Axios, React Router Dom
 
 ### Backend (Server)
+Node.js, Express.js, MongoDB, Mongoose, JWT, Bcrypt, Multer, CORS
 
-* **Node.js:** Sunucu tarafı JavaScript çalışma ortamı.
-* **Express.js:** Node.js için minimalist ve esnek web uygulaması çatısı (RESTful API oluşturmak için).
-* **MongoDB:** Ölçeklenebilir ve esnek NoSQL veri tabanı.
-* **Mongoose:** MongoDB ile Node.js arasında kolay etkileşim sağlayan Object Data Modeling (ODM) kütüphanesi.
-* **JSON Web Tokens (JWT):** Kullanıcı kimlik doğrulama ve yetkilendirme için güvenli token tabanlı sistem.
-* **Bcrypt:** Parola hashleme için.
-* **Multer:** Dosya yüklemelerini yönetmek için Node.js middleware.
-* **CORS:** Çapraz kaynak isteklere izin vermek için.
-## Kurulum
+---
+
+## ⚙️ Kurulum
 
 ### 1. Ortam değişkenleri
 
-Backend ve frontend, gizli bilgileri `.env` dosyalarından okur. Örnek dosyalar depoda mevcuttur:
+Backend ve frontend gizli bilgileri `.env` dosyalarından okur. Örnek dosyalar depoda mevcuttur:
 
 ```bash
 cp server/.env.example server/.env
@@ -69,13 +61,13 @@ node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"
 
 Opsiyonel: `PORT`, `JWT_EXPIRES_IN`, `GEMINI_API_KEY`, `CORS_ORIGINS`.
 
-`client/.env` içinde yalnızca backend adresi bulunur:
+`client/.env` yalnızca backend adresini içerir:
 
 ```
 VITE_API_URL=http://localhost:5000
 ```
 
-> Bu değerlerden biri eksikse sunucu başlarken açık bir hata mesajı verip durur.
+> Zorunlu değerlerden biri eksikse sunucu başlarken açık bir hata mesajı verip durur.
 
 ### 2. Bağımlılıklar ve çalıştırma
 
@@ -87,120 +79,77 @@ cd server && npm install && npm run dev
 cd client && npm install && npm run dev
 ```
 
-### 3. Sağlık kontrolü
+Frontend `http://localhost:5173`, backend `http://localhost:5000` adresinde çalışır.
 
-Bir şeyler çalışmıyorsa önce şu ucu kontrol edin:
+---
+
+## 🩺 Sorun giderme
+
+Bir şey çalışmıyorsa önce sağlık ucunu kontrol edin:
 
 ```bash
 curl http://localhost:5000/api/health
+# canlı: curl https://konya-backend.onrender.com/api/health
 ```
 
-* `{"status":"ok","database":"connected"}` → sunucu ve veritabanı sağlıklı.
-* `{"status":"degraded","database":"disconnected"}` → **veritabanına bağlanılamıyor.**
-  Giriş yapma ve kursların yüklenmesi dahil veriye dokunan tüm işlemler bu durumda
-  `503 DB_UNAVAILABLE` döner. Sunucu logundaki kontrol listesine bakın:
-  `MONGO_URI` doğru mu, Atlas kümesi duraklatılmış mı, Network Access'te IP izinli mi
-  (Render gibi dinamik IP'ler için `0.0.0.0/0`).
+| Yanıt | Anlamı |
+| --- | --- |
+| `{"status":"ok","database":"connected"}` | Sunucu ve veritabanı sağlıklı. |
+| `{"status":"degraded","database":"disconnected"}` | **Veritabanına bağlanılamıyor.** Giriş yapma ve kurs listesi dahil veriye dokunan tüm istekler `503 DB_UNAVAILABLE` döner. |
 
-## Kullanım
+`disconnected` görüyorsanız sunucu logundaki kontrol listesine bakın:
 
-Her iki sunucu (backend ve frontend) da çalışmaya başladıktan sonra:
+1. `MONGO_URI` doğru mu? (kullanıcı adı / parola / veritabanı adı)
+2. MongoDB Atlas kümesi duraklatılmış (paused) olabilir → **Resume** edin.
+3. Atlas → **Network Access** içinde sunucunun IP'si izinli mi? Render/Vercel gibi
+   dinamik IP'ler için `0.0.0.0/0` ekleyin.
+4. Parolada `@ : / ? #` gibi karakterler varsa URL-encode edilmeli.
 
-1.  Tarayıcınızda frontend uygulamasının adresine gidin (genellikle `http://localhost:5173`).
-2.  Kayıt olun veya mevcut bir hesapla giriş yapın.
-3.  Ana sayfada kurslara göz atın, detaylarını inceleyin ve sepete ekleyin.
-4.  Admin panelini ziyaret ederek (eğer yetkiniz varsa) içerik yönetimi fonksiyonlarını deneyin.
+Tarayıcı konsolunda **CORS** hatası görüyorsanız frontend adresinizi sunucudaki
+`CORS_ORIGINS` ortam değişkenine ekleyin (`localhost`, `konyaereglisatis.com`
+ve `*.vercel.app` / `*.netlify.app` zaten izinlidir).
 
-## Proje Yapısı
+---
 
-Projenin ana dizin yapısı aşağıdaki gibidir:
-``
-├── client/                     # Frontend Uygulaması (React.js, Redux, Tailwind CSS)
-│   ├── dist/                   # Üretim için derlenmiş dosyalar (build sonrası)
-│   ├── node_modules/           # Frontend bağımlılıkları
-│   ├── public/                 # Statik frontend dosyaları (favicon, index.html için ikonlar vb.)
-│   ├── src/                    # Frontend kaynak kodları
-│   │   ├── components/         # Tekrar kullanılabilir UI bileşenleri
-│   │   │   ├── CourseCard.jsx  # Kurs kartı
-│   │   │   ├── Navbar.jsx      # Gezinme çubuğu
-│   │   │   ├── One2One.jsx     # Birebir görüşme bileşeni (varsa)
-│   │   │   └── useToken.js     # Token yönetimi için custom hook (veya benzeri)
-│   │   ├── hooks/              # Özel React Hook'ları
+## 📂 Proje Yapısı
+
+```text
+├── client/                     # Frontend (React, Redux Toolkit, Tailwind, Vite)
+│   ├── public/                 # Statik dosyalar
+│   ├── src/
+│   │   ├── components/         # CourseCard, Navbar, Oner2
+│   │   ├── hooks/              # useToken
 │   │   ├── pages/              # Uygulama sayfaları
-│   │   │   ├── AdminCourseList.jsx # Admin kurs listesi
-│   │   │   ├── AdminUserList.jsx   # Admin kullanıcı listesi
-│   │   │   ├── AuthPage.jsx        # Kimlik doğrulama sayfası (giriş/kayıt)
-│   │   │   ├── CartPage.jsx        # Sepet sayfası
-│   │   │   ├── CourseDetailPage.jsx # Kurs detay sayfası
-│   │   │   ├── CourseEditPage.jsx  # Kurs düzenleme sayfası (Admin)
-│   │   │   ├── CoursePage.jsx      # Tüm kursları listeleme sayfası
-│   │   │   ├── CourseUploadPage.jsx # Kurs yükleme sayfası (Admin)
-│   │   │   ├── ErrorPage.jsx       # Hata sayfası
-│   │   │   ├── FakePaymentPage.jsx # Sahte ödeme sayfası
-│   │   │   ├── HomePage.jsx        # Ana sayfa
-│   │   │   ├── Love.jsx            # Beğenilenler sayfası (varsa)
-│   │   │   ├── MyCourseDetailPage.jsx # Benim kurslarım detay sayfası
-│   │   │   ├── MyCreatedCourses.jsx # Oluşturduğum kurslar sayfası (Eğitmen)
-│   │   │   ├── Portfolio.jsx       # Portfolio sayfası (varsa)
-│   │   │   ├── ProfileSettings.jsx # Profil ayarları sayfası
-│   │   │   ├── ProjectDetailPage.jsx # Proje detay sayfası (varsa)
-│   │   │   └── RoadMapPage.jsx     # Öğrenme yol haritası sayfası
-│   │   ├── reducers/           # Redux slice'ları (Redux Toolkit ile)
-│   │   │   ├── authSlice.js    # Kimlik doğrulama state'i
-│   │   │   ├── cartSlice.js    # Sepet state'i
-│   │   │   ├── courseSlice.js  # Kurs state'i
-│   │   │   ├── modalSlice.js   # Modal state'i
-│   │   │   ├── myCourseSlice.js # Benim kurslarım state'i
-│   │   │   ├── profileSlice.js # Profil state'i
-│   │   │   └── userSlice.js    # Kullanıcı state'i
-│   │   └── store.js            # Redux store yapılandırması
-│   │   ├── App.jsx             # Ana React uygulama bileşeni
-│   │   ├── index.css           # Genel CSS (Tailwind config çıktısı veya ek stiller)
-│   │   └── main.jsx            # React uygulamasının giriş noktası
-│   ├── .eslintrc.js            # ESLint yapılandırması
-│   ├── .gitignore              # Git tarafından yoksayılacak dosyalar
-│   ├── index.html              # Frontend ana HTML dosyası
-│   ├── package-lock.json       # Bağımlılık kilit dosyası
-│   ├── package.json            # Frontend bağımlılıkları ve scriptleri
-│   ├── postcss.config.js       # PostCSS yapılandırması (Tailwind için)
-│   ├── README.md               # Frontend'e özel README (isteğe bağlı)
-│   ├── tailwind.config.js      # Tailwind CSS yapılandırması
-│   └── vite.config.js          # Vite yapılandırması
-├── server/                     # Backend Uygulaması (Node.js, Express, MongoDB)
-│   ├── config/                 # Yapılandırma dosyaları
-│   │   └── database.js         # Veritabanı bağlantı ayarları
-│   ├── controllers/            # API isteklerini işleyen kontrolcüler
-│   │   ├── authController.js   # Kimlik doğrulama işlemleri
-│   │   ├── courseController.js # Kurs işlemleri
-│   │   ├── profileController.js # Profil işlemleri
-│   │   ├── purchaseController.js # Satın alma işlemleri
-│   │   └── userController.js   # Kullanıcı işlemleri
-│   ├── middleware/             # Express middleware'ları
-│   │   └── verifyToken.js      # JWT doğrulama middleware'i
-│   ├── models/                 # MongoDB şemaları (Mongoose modelleri)
-│   │   ├── authModel.js        # Kimlik doğrulama modeli (Kullanıcı modeli)
-│   │   └── courseModel.js      # Kurs modeli
-│   ├── public/                 # Statik backend dosyaları (örn: yüklenen resimler)
-│   │   └── uploads/            # Dosya yüklemelerinin kaydedildiği dizin
-│   ├── routes/                 # API rotaları
-│   │   ├── authRoute.js        # Kimlik doğrulama rotaları
-│   │   ├── courseRoute.js      # Kurs rotaları
-│   │   ├── profileRoute.js     # Profil rotaları
-│   │   └── purchaseRoute.js    # Satın alma rotaları
-│   ├── .env.example            # Ortam değişkenleri örnek dosyası
-│   ├── .gitignore              # Git tarafından yoksayılacak dosyalar
-│   ├── index.js                # Backend uygulamasının ana giriş noktası
-│   ├── package-lock.json       # Bağımlılık kilit dosyası
-│   └── package.json            # Backend bağımlılıkları ve scriptleri
-├── .gitignore                  # Proje kök dizini için Git yoksayma dosyası
-├── README.md                   # Bu dosya (projenin ana README'si)``
-
-
-## Geliştirici
-Bu projenin geliştirilmesi ve bakımı [Adınız Soyadınız / Ekibinizin Adı] tarafından yapılmaktadır.
-
-Nurullah Mencik 
-e-mail:nurullahmencik42@gmail.com
-Linkedin : https://www.linkedin.com/in/nurullah-mencik-6b692a216
-Portfolio : http://konyaereglisatis.com/portfolio
-
+│   │   ├── portfolio/          # Portfolyo bölümü bileşenleri
+│   │   ├── redux/
+│   │   │   ├── reducers/       # auth, cart, course, modal, myCourses, profile, user
+│   │   │   └── store.js
+│   │   ├── utils/
+│   │   │   └── api.js          # API adresi + axios interceptor'ları (tek nokta)
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── .env.example
+│   ├── index.html
+│   ├── package.json
+│   ├── postcss.config.js
+│   ├── tailwind.config.js
+│   └── vite.config.js
+├── server/                     # Backend (Node.js, Express, MongoDB)
+│   ├── config/
+│   │   ├── database.js         # Mongoose bağlantısı ve teşhis logları
+│   │   ├── env.js              # Ortam değişkeni doğrulaması
+│   │   └── multerConfig.js     # Dosya yükleme ayarları
+│   ├── controllers/            # auth, course, profile, purchase
+│   ├── middleware/
+│   │   ├── requireAdmin.js
+│   │   └── verifyToken.js
+│   ├── models/                 # authModel, courseModel
+│   ├── public/uploads/         # Yüklenen dosyalar (git'e dahil değil)
+│   ├── routes/                 # auth, course, profile, purchase, roadmap, simpleAi
+│   ├── .env.example
+│   ├── index.js                # Sunucu giriş noktası
+│   └── package.json
+├── .gitignore
+└── README.md
+```

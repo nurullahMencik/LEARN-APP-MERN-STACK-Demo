@@ -32,6 +32,9 @@ const defaultOrigins = [
   "http://konyaereglisatis.com",
   "https://konyaereglisatis.com",
   "https://www.konyaereglisatis.com",
+  // Canlı frontend (Vercel). Listede olmadığı için tarayıcı giriş isteklerini
+  // CORS hatasıyla engelliyordu.
+  "https://portfolio-udemy-frontend.vercel.app",
 ];
 
 module.exports = {

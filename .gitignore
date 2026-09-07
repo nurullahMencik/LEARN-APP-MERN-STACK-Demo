@@ -1,0 +1,32 @@
+# bağımlılıklar
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# build çıktıları
+build/
+dist/
+client/dist/
+
+# ortam değişkenleri — .env ASLA commit'lenmemeli
+.env
+.env.*
+!.env.example
+!.env.development
+!.env.production
+
+# yüklenen dosyalar (repoyu şişirir, sunucuda tutulur)
+server/public/uploads/*
+!server/public/uploads/.gitkeep
+
+# log dosyaları
+*.log
+npm-debug.log*
+logs/
+
+# editör / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

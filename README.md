@@ -8,7 +8,7 @@ Bu proje, modern web teknolojilerini kullanarak geliştirilmiş kapsamlı bir e�
 
 * **Canlı Site:** (https://portfolio-udemy-frontend.vercel.app/)
 * **LinkedIn:** (https://www.linkedin.com/in/nurullah-mencik-6b692a216)
-* **Portfolio:** (https://www.nurullahmencik.com/)
+* **Portfolio:** (https://www.nurullahmencik.com.tr/)
 * **E-posta:** nurullahmencik42@gmail.com
 
 ---
